@@ -2,12 +2,12 @@
 Garden of Eden is an online store where you can buy plants.
 
 # Members
-- Antonio Carbonó
-- Santiago Neusa
-- Jhonnathan Ocampo
+- Humberto Antonio Carbonó Pedroza
+- Santiago Neusa Ruiz
+- Jhonnathan Stiven Ocampo Diaz
 
 # Important Links
-- Deliveries
+- Delivery
 - Styles' Guide
 - Programming Rules
 - Interesting Functionalities
