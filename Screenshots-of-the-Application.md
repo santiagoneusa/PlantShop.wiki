@@ -1,1 +1,11 @@
-Screenshots of the most important parts
+# Homepage
+
+# Single-plant view
+
+# Search by category
+
+# Guides
+
+# Admin Panel
+
+# Edit Plant
