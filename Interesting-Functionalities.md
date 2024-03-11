@@ -1,4 +1,3 @@
-# Description
 # F1: Search Products
 # F2: Order Products
 # F3: Up-vote and Down-vote Reviews
