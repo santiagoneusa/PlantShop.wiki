@@ -63,6 +63,6 @@
 - Every view must implement Lang for its texts except when is information extracted from a variable/object.
 
 # Routes
-- Every route is associated with a controller
+- Every route is associated with a method of a controller
 - Functions are not allowed in the definition of a route
 - Each route group is in a separate file
