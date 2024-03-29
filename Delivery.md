@@ -8,7 +8,8 @@ Garden of Eden is an online store where you can choose between a lot of plants t
 ## Classes Model
 ![Garden of Eden](https://github.com/santiagoneusa/PlantShop/assets/99107537/226fed87-875b-423b-a457-200220e417e4)
 ## Architecture Diagram
-![Corregido](https://github.com/santiagoneusa/PlantShop/assets/140736911/72267093-4cfb-4084-9c89-262e26448af2)
+![Diagrama final drawio](https://github.com/santiagoneusa/PlantShop/assets/140736911/7676c6b4-f2c5-4ccd-9878-8456fd4a3054)
+
 
 
 
