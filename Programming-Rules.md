@@ -34,7 +34,7 @@
      * $this->attributes['name'] - string - contains the user name
      ...
      * $this->attributes['updated_at'] - timestamp - contains the user update date
-
+     *
      * $this-> orders - Order[] - contains the associated orders
      * $this-> reviews - Review[] - contains the associated reviews
      */
