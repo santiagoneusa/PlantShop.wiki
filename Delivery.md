@@ -10,6 +10,11 @@ Garden of Eden is an online store where you can choose between a lot of plants t
 ## Architecture Diagram
 ![Diagrama de arquitectura final corregido drawio](https://github.com/santiagoneusa/PlantShop/assets/140736911/02836746-9952-4c4e-84c4-923eaa1571a5)
 
-
+# Second Delivery
+## Classes Model
+![Diagrama de clases](https://github.com/santiagoneusa/PlantShop/assets/140736911/ff65aaeb-fd6b-4981-a6b5-783f3062a2ef)
+## Architecture Diagram
+![Diagrama de arquitectura entrega 2 drawio](https://github.com/santiagoneusa/PlantShop/assets/140736911/c13a62d8-b90f-4a3a-9da0-d7f70bca61ba)
+## Web site URL: 34.134.181.54
 
 
